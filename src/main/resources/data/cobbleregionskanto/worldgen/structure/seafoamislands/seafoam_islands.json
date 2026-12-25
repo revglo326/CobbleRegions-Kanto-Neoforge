@@ -1,0 +1,30 @@
+{
+    "type": "lithostitched:jigsaw",
+    "biomes": {
+        "type": "neoforge:and",
+        "values": [
+            "#c:is_deep_ocean",
+            {
+                "type": "neoforge:not",
+                "value": "#c:is_cold"
+            }
+        ]
+    },
+    "step": "surface_structures",
+    "spawn_overrides": {
+        "monster": {
+            "bounding_box": "full",
+            "spawns": []
+        }
+    },
+    "use_expansion_hack": true,
+    "max_distance_from_center": 80,
+    "project_start_to_heightmap": "WORLD_SURFACE_WG",
+    "start_height": {
+        "absolute": -36
+    },
+    "start_pool": "cobbleregionskanto:seafoamislands/seafoam_islands",
+    "size": 4,
+    "terrain_adaptation": "none",
+    "liquid_settings": "ignore_waterlogging"
+}
